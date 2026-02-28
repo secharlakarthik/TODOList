@@ -1,0 +1,261 @@
+import { useState } from 'react';
+
+function TodoList() {
+  const [todos, setTodos] = useState([
+    { id: 1, text: 'Learn React hooks', completed: false },
+    { id: 2, text: 'Build a form', completed: true },
+    { id: 3, text: 'Fetch API data', completed: false }
+  ]);
+  const [inputValue, setInputValue] = useState('');
+
+  const addTodo = () => {
+    if (inputValue.trim()) {
+      setTodos([...todos, { id: Date.now(), text: inputValue, completed: false }]);
+      setInputValue('');
+    }
+  };
+
+  const toggleTodo = (id) => {
+    setTodos(todos.map(todo =>
+      todo.id === id ? { ...todo, completed: !todo.completed } : todo
+    ));
+  };
+
+  return (
+    <div style={{ padding: '20px', maxWidth: '400px' }}>
+      <h2>Todo List</h2>
+      <input
+        value={inputValue}
+        onChange={(e) => setInputValue(e.target.value)}
+        placeholder="Add new todo"
+        style={{ marginRight: '10px', padding: '5px' }}
+      />
+      <button onClick={addTodo}>Add</button>
+      <ul style={{ marginTop: '20px', padding: 0 }}>
+        {todos.map((todo) => (
+          <li
+            key={todo.id} // Required for efficient list rendering
+            style={{
+              textDecoration: todo.completed ? 'line-through' : 'none',
+              padding: '10px',
+              borderBottom: '1px solid #eee'
+            }}
+            onClick={() => toggleTodo(todo.id)}
+          >
+            {todo.text}
+          </li>
+        ))}
+      </ul>
+      <p>Total: {todos.length} todos</p>
+    </div>
+  );
+}
+import { useState } from 'react';
+
+function TodoList() {
+  const [todos, setTodos] = useState([
+    { id: 1, text: 'Learn React hooks', completed: false },
+    { id: 2, text: 'Build a form', completed: true },
+    { id: 3, text: 'Fetch API data', completed: false }
+  ]);
+  const [inputValue, setInputValue] = useState('');
+
+  const addTodo = () => {
+    if (inputValue.trim()) {
+      setTodos([...todos, { id: Date.now(), text: inputValue, completed: false }]);
+      setInputValue('');
+    }
+  };
+
+  const toggleTodo = (id) => {
+    setTodos(todos.map(todo =>
+      todo.id === id ? { ...todo, completed: !todo.completed } : todo
+    ));
+  };
+
+  return (
+    <div style={{ padding: '20px', maxWidth: '400px' }}>
+      <h2>Todo List</h2>
+      <input
+        value={inputValue}
+        onChange={(e) => setInputValue(e.target.value)}
+        placeholder="Add new todo"
+        style={{ marginRight: '10px', padding: '5px' }}
+      />
+      <button onClick={addTodo}>Add</button>
+      <ul style={{ marginTop: '20px', padding: 0 }}>
+        {todos.map((todo) => (
+          <li
+            key={todo.id} // Required for efficient list rendering
+            style={{
+              textDecoration: todo.completed ? 'line-through' : 'none',
+              padding: '10px',
+              borderBottom: '1px solid #eee'
+            }}
+            onClick={() => toggleTodo(todo.id)}
+          >
+            {todo.text}
+          </li>
+        ))}
+      </ul>
+      <p>Total: {todos.length} todos</p>
+    </div>
+  );
+}
+import { useState } from 'react';
+
+function TodoList() {
+  const [todos, setTodos] = useState([
+    { id: 1, text: 'Learn React hooks', completed: false },
+    { id: 2, text: 'Build a form', completed: true },
+    { id: 3, text: 'Fetch API data', completed: false }
+  ]);
+  const [inputValue, setInputValue] = useState('');
+
+  const addTodo = () => {
+    if (inputValue.trim()) {
+      setTodos([...todos, { id: Date.now(), text: inputValue, completed: false }]);
+      setInputValue('');
+    }
+  };
+
+  const toggleTodo = (id) => {
+    setTodos(todos.map(todo =>
+      todo.id === id ? { ...todo, completed: !todo.completed } : todo
+    ));
+  };
+
+  return (
+    <div style={{ padding: '20px', maxWidth: '400px' }}>
+      <h2>Todo List</h2>
+      <input
+        value={inputValue}
+        onChange={(e) => setInputValue(e.target.value)}
+        placeholder="Add new todo"
+        style={{ marginRight: '10px', padding: '5px' }}
+      />
+      <button onClick={addTodo}>Add</button>
+      <ul style={{ marginTop: '20px', padding: 0 }}>
+        {todos.map((todo) => (
+          <li
+            key={todo.id} // Required for efficient list rendering
+            style={{
+              textDecoration: todo.completed ? 'line-through' : 'none',
+              padding: '10px',
+              borderBottom: '1px solid #eee'
+            }}
+            onClick={() => toggleTodo(todo.id)}
+          >
+            {todo.text}
+          </li>
+        ))}
+      </ul>
+      <p>Total: {todos.length} todos</p>
+    </div>
+  );
+}
+import { useState } from 'react';
+
+function TodoList() {
+  const [todos, setTodos] = useState([
+    { id: 1, text: 'Learn React hooks', completed: false },
+    { id: 2, text: 'Build a form', completed: true },
+    { id: 3, text: 'Fetch API data', completed: false }
+  ]);
+  const [inputValue, setInputValue] = useState('');
+
+  const addTodo = () => {
+    if (inputValue.trim()) {
+      setTodos([...todos, { id: Date.now(), text: inputValue, completed: false }]);
+      setInputValue('');
+    }
+  };
+
+  const toggleTodo = (id) => {
+    setTodos(todos.map(todo =>
+      todo.id === id ? { ...todo, completed: !todo.completed } : todo
+    ));
+  };
+
+  return (
+    <div style={{ padding: '20px', maxWidth: '400px' }}>
+      <h2>Todo List</h2>
+      <input
+        value={inputValue}
+        onChange={(e) => setInputValue(e.target.value)}
+        placeholder="Add new todo"
+        style={{ marginRight: '10px', padding: '5px' }}
+      />
+      <button onClick={addTodo}>Add</button>
+      <ul style={{ marginTop: '20px', padding: 0 }}>
+        {todos.map((todo) => (
+          <li
+            key={todo.id} // Required for efficient list rendering
+            style={{
+              textDecoration: todo.completed ? 'line-through' : 'none',
+              padding: '10px',
+              borderBottom: '1px solid #eee'
+            }}
+            onClick={() => toggleTodo(todo.id)}
+          >
+            {todo.text}
+          </li>
+        ))}
+      </ul>
+      <p>Total: {todos.length} todos</p>
+    </div>
+  );
+}
+import { useState } from 'react';
+
+function TodoList() {
+  const [todos, setTodos] = useState([
+    { id: 1, text: 'Learn React hooks', completed: false },
+    { id: 2, text: 'Build a form', completed: true },
+    { id: 3, text: 'Fetch API data', completed: false }
+  ]);
+  const [inputValue, setInputValue] = useState('');
+
+  const addTodo = () => {
+    if (inputValue.trim()) {
+      setTodos([...todos, { id: Date.now(), text: inputValue, completed: false }]);
+      setInputValue('');
+    }
+  };
+
+  const toggleTodo = (id) => {
+    setTodos(todos.map(todo =>
+      todo.id === id ? { ...todo, completed: !todo.completed } : todo
+    ));
+  };
+
+  return (
+    <div style={{ padding: '20px', maxWidth: '400px' }}>
+      <h2>Todo List</h2>
+      <input
+        value={inputValue}
+        onChange={(e) => setInputValue(e.target.value)}
+        placeholder="Add new todo"
+        style={{ marginRight: '10px', padding: '5px' }}
+      />
+      <button onClick={addTodo}>Add</button>
+      <ul style={{ marginTop: '20px', padding: 0 }}>
+        {todos.map((todo) => (
+          <li
+            key={todo.id} // Required for efficient list rendering
+            style={{
+              textDecoration: todo.completed ? 'line-through' : 'none',
+              padding: '10px',
+              borderBottom: '1px solid #eee'
+            }}
+            onClick={() => toggleTodo(todo.id)}
+          >
+            {todo.text}
+          </li>
+        ))}
+      </ul>
+      <p>Total: {todos.length} todos</p>
+    </div>
+  );
+}
+export default TodoList;
